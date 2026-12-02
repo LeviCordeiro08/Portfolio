@@ -1,0 +1,714 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --fundo: #f7f8fc;
+    --branco: #ffffff;
+    --azul: #0755c9;
+    --azul-claro: #e8effc;
+    --texto: #17243a;
+    --texto-secundario: #647084;
+    --borda: #e9edf5;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--fundo);
+    color: var(--texto);
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+
+header {
+    width: 100%;
+    min-height: 65px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--branco);
+    border-bottom: 1px solid var(--borda);
+}
+
+header span h2 {
+    font-size: 18px;
+    font-weight: 750;
+    letter-spacing: -0.8px;
+}
+
+.header-redirecionamento {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.header-redirecionamento a {
+    font-size: 12px;
+    color: var(--texto-secundario);
+    transition: 0.3s;
+}
+
+.header-redirecionamento a:hover {
+    color: var(--azul);
+}
+
+header hr {
+    display: none;
+}
+
+
+
+
+main {
+    width: 100%;
+    padding: 30px 20px;
+}
+
+
+.biografia {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 0 40px;
+    border-bottom: 1px solid var(--borda);
+}
+
+.minha-foto {
+    width: 125px;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--branco);
+    box-shadow: 0 4px 20px rgba(20, 40, 80, 0.08);
+}
+
+.biografia > div:first-of-type {
+    width: 100%;
+}
+
+.biografia > div:first-of-type h1 {
+    font-size: 25px;
+    letter-spacing: -0.8px;
+    margin-bottom: 8px;
+}
+
+.biografia > div:first-of-type h3 {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--azul);
+    margin-bottom: 18px;
+}
+
+.biografia > div:first-of-type p {
+    color: var(--texto-secundario);
+    font-size: 13px;
+    line-height: 1.8;
+    text-align: left;
+}
+
+
+
+.skills {
+    width: 100%;
+    margin-top: 5px;
+}
+
+.skills h2 {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--texto-secundario);
+    margin-bottom: 15px;
+}
+
+.skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    list-style: none;
+}
+
+.skills li {
+    background: var(--azul-claro);
+    color: var(--texto);
+    padding: 9px 13px;
+    border-radius: 30px;
+    font-size: 11px;
+    transition: 0.3s;
+}
+
+.skills li:hover {
+    background: #d6e3fc;
+    transform: translateY(-2px);
+}
+
+
+
+
+.portfolio {
+    padding: 40px 0;
+}
+
+.portfolio-header {
+    margin-bottom: 20px;
+}
+
+.portfolio-header h2,
+.contato > h2 {
+    font-size: 11px;
+    letter-spacing: 2.5px;
+    color: var(--azul);
+    margin-bottom: 8px;
+}
+
+.portfolio-header h1,
+.contato > h1 {
+    font-size: 26px;
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+}
+
+.portfolio-header h4 {
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--texto-secundario);
+}
+
+.card1 {
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 5px 20px rgba(20, 40, 80, 0.035);
+    transition: 0.3s;
+}
+
+.card1:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(20, 40, 80, 0.08);
+}
+
+.card1 h4 {
+    font-size: 11px;
+    color: var(--texto-secundario);
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.card1 h2 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.card1 p {
+    color: var(--texto-secundario);
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.card1 ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.card1 li {
+    background: var(--azul-claro);
+    color: var(--texto);
+    font-size: 11px;
+    padding: 7px 12px;
+    border-radius: 20px;
+}
+
+.card1 hr {
+    border: none;
+    border-top: 1px solid var(--borda);
+    margin-bottom: 18px;
+}
+
+.card1 a {
+    color: var(--azul);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.card1 a:hover {
+    text-decoration: underline;
+}
+
+
+
+.contato {
+    padding: 30px 0;
+}
+
+.contato > p {
+    color: var(--texto-secundario);
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.contato > button {
+    width: calc(50% - 8px);
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    color: var(--texto);
+    border-radius: 8px;
+    padding: 12px 5px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.contato > button:hover {
+    border-color: var(--azul);
+    color: var(--azul);
+    transform: translateY(-2px);
+}
+
+
+
+
+.card-social {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 25px;
+}
+
+.card-social h3 {
+    width: 100%;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.card-social a {
+    color: var(--texto-secundario);
+    font-size: 11px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.card-social a:hover {
+    color: var(--azul);
+}
+
+
+
+.card-formulario {
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 18px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: 0 5px 20px rgba(20, 40, 80, 0.035);
+}
+
+.card-formulario label {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card-formulario h3 {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.card-formulario input {
+    width: 100%;
+    min-height: 42px;
+    background: var(--fundo);
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    padding: 12px 15px;
+    outline: none;
+    font-family: inherit;
+    font-size: 12px;
+    color: var(--texto);
+    transition: 0.3s;
+}
+
+.card-formulario input:focus {
+    border-color: var(--azul);
+    box-shadow: 0 0 0 3px rgba(7, 85, 201, 0.08);
+}
+
+.card-formulario input::placeholder {
+    color: #a0a9b8;
+}
+
+.card-formulario button {
+    background: var(--azul);
+    color: var(--branco);
+    border: none;
+    border-radius: 8px;
+    min-height: 42px;
+    padding: 12px 20px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.card-formulario button:hover {
+    background: #0645a3;
+    transform: translateY(-2px);
+}
+
+
+
+
+footer {
+    width: 100%;
+    padding: 25px 15px 20px;
+    background: var(--branco);
+    border-top: 1px solid var(--borda);
+    text-align: center;
+}
+
+footer > div:first-child {
+    padding-bottom: 20px;
+}
+
+footer > div:first-child hr {
+    display: block;
+    border: none;
+    border-top: 1px solid var(--borda);
+    margin-bottom: 20px;
+}
+
+footer h3 {
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+footer h4 {
+    font-size: 10px;
+    font-weight: 400;
+    color: var(--texto-secundario);
+    line-height: 1.6;
+}
+
+
+
+
+.guias {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: var(--branco);
+    border-top: 1px solid var(--borda);
+    padding: 15px 5px 5px;
+    margin-top: 10px;
+}
+
+.guias h4 {
+    font-size: 11px;
+    color: var(--texto-secundario);
+}
+
+.icon-sobre,
+.icon-projetos,
+.icon-contato {
+    display: none;
+}
+
+
+/*TABLETS RESPONSIVIDADE*/
+
+@media (min-width: 600px) {
+
+    header {
+        min-height: 75px;
+        padding: 0 6%;
+    }
+
+    header span h2 {
+        font-size: 20px;
+    }
+
+    .header-redirecionamento {
+        gap: 25px;
+    }
+
+    .header-redirecionamento a {
+        font-size: 14px;
+    }
+
+    main {
+        max-width: 750px;
+        margin: auto;
+        padding: 45px 25px;
+    }
+
+    .biografia {
+        display: grid;
+        grid-template-columns: 1fr 160px;
+        grid-template-areas:
+            "texto foto"
+            "skills skills";
+        text-align: left;
+        gap: 25px;
+    }
+
+    .minha-foto {
+        grid-area: foto;
+        width: 150px;
+        height: 150px;
+        justify-self: center;
+    }
+
+    .biografia > div:first-of-type {
+        grid-area: texto;
+    }
+
+    .biografia > div:first-of-type h1 {
+        font-size: 30px;
+    }
+
+    .biografia > div:first-of-type p {
+        font-size: 14px;
+    }
+
+    .skills {
+        grid-area: skills;
+    }
+
+    .skills h2 {
+        font-size: 12px;
+    }
+
+    .skills ul {
+        justify-content: flex-start;
+    }
+
+    .skills li {
+        font-size: 12px;
+    }
+
+    .portfolio {
+        padding: 55px 0;
+    }
+
+    .portfolio-header h1,
+    .contato > h1 {
+        font-size: 30px;
+    }
+
+    .card1 {
+        padding: 28px;
+    }
+
+    .card1 h2 {
+        font-size: 21px;
+    }
+
+    .card1 p {
+        font-size: 14px;
+    }
+
+    .contato {
+        padding: 40px 0;
+    }
+
+    .contato > p {
+        font-size: 14px;
+    }
+
+    .contato > button {
+        width: auto;
+        padding: 13px 25px;
+        margin-right: 10px;
+        font-size: 14px;
+    }
+
+    .card-social {
+        justify-content: flex-start;
+        gap: 25px;
+        padding: 18px 22px;
+    }
+
+    .card-social h3 {
+        width: auto;
+        margin-right: auto;
+        margin-bottom: 0;
+    }
+
+    .card-social a {
+        font-size: 13px;
+    }
+
+    .card-formulario {
+        padding: 25px;
+    }
+
+    .card-formulario h3 {
+        font-size: 13px;
+    }
+
+    .card-formulario input,
+    .card-formulario button {
+        font-size: 13px;
+        min-height: 45px;
+    }
+
+    footer {
+        padding: 35px 8%;
+    }
+
+    footer h3 {
+        font-size: 13px;
+    }
+
+    footer h4 {
+        font-size: 12px;
+    }
+
+}
+
+
+/*DESKTOP RESPONSIVIDADE*/
+
+@media (min-width: 900px) {
+
+    header {
+        padding: 0 8%;
+    }
+
+    header span h2 {
+        font-size: 22px;
+    }
+
+    .header-redirecionamento {
+        gap: 35px;
+    }
+
+    main {
+        max-width: 1150px;
+        padding: 60px 35px;
+    }
+
+    .biografia {
+        grid-template-columns: 1fr 220px;
+        gap: 35px;
+        padding: 30px 0 55px;
+    }
+
+    .minha-foto {
+        width: 200px;
+        height: 200px;
+    }
+
+    .biografia > div:first-of-type h1 {
+        font-size: 38px;
+    }
+
+    .biografia > div:first-of-type h3 {
+        font-size: 16px;
+    }
+
+    .biografia > div:first-of-type p {
+        font-size: 15px;
+        line-height: 1.9;
+        max-width: 650px;
+    }
+
+    .skills li {
+        padding: 10px 18px;
+        font-size: 13px;
+    }
+
+    .portfolio {
+        padding: 65px 0;
+    }
+
+    .portfolio-header {
+        margin-bottom: 30px;
+    }
+
+    .portfolio-header h2,
+    .contato > h2 {
+        font-size: 12px;
+    }
+
+    .portfolio-header h1,
+    .contato > h1 {
+        font-size: 32px;
+    }
+
+    .card1 {
+        padding: 30px;
+        border-radius: 14px;
+    }
+
+    .card1 h4 {
+        font-size: 12px;
+    }
+
+    .card1 h2 {
+        font-size: 22px;
+    }
+
+    .card1 p {
+        font-size: 14px;
+    }
+
+    .card1 li {
+        font-size: 12px;
+    }
+
+    .contato {
+        padding: 50px 0;
+    }
+
+    .contato > p {
+        font-size: 15px;
+        max-width: 650px;
+    }
+
+    .card-formulario {
+        padding: 25px;
+        gap: 18px;
+    }
+
+    .card-social {
+        padding: 18px 22px;
+    }
+
+}
